@@ -87,5 +87,8 @@
     "setupFilesAfterEnv": [
       "<rootDir>/tests/setupTests.js"
     ]
+  },
+  "overrides": {
+    "shell-quote": "1.7.3"
   }
 }
