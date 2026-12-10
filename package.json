@@ -87,5 +87,9 @@
     "setupFilesAfterEnv": [
       "<rootDir>/tests/setupTests.js"
     ]
+  },
+  "overrides": {
+    "form-data@^2.0.0": "2.5.5",
+    "form-data@^3.0.0": "3.0.5"
   }
 }
